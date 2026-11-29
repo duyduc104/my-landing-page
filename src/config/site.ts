@@ -6,8 +6,14 @@ import type { SiteConfig } from '@/types';
 export const site: SiteConfig = {
   name: 'Công ty TNHH Xây Dựng và Cải Tạo HOMEHANOI',
   shortName: 'HomeHN',
-  slogan:
-    'Tư vấn, thiết kế, thi công xây mới, sửa chữa cải tạo nhà ở, văn phòng... trọn gói',
+  slogan: `Tư vấn, thiết kế, thi công xây mới, sửa chữa cải tạo nhà ở, văn phòng... trọn gói\n
+    Nguyên tắc Khách hàng cảm nhận qua nội dung
+    - Bán giải pháp, không bán sản phẩm Nam Khôi Home tìm hiểu vấn đề của ngôi nhà trước khi đề xuất dịch vụ.
+    - Cung cấp giá trị, không chỉ cạnh tranh giá Giúp khách hàng cân đối ngân sách, công năng và giá trị lâu dài.
+    - Bằng chứng thay cho quảng cáo Cần chứng minh bằng khảo sát, dự toán, hồ sơ và công trình thực tế.
+    - Kết quả thay cho lời hứa Tập trung vào chất lượng, tiến độ và sự an tâm trong quá trình thi công.
+    - Thấu hiểu thay vì tâng bốc Bắt đầu bằng những băn khoăn thực tế của gia chủ.
+    - Để khách hàng tự lựa chọn Không thúc ép ký hợp đồng; cho phép khách hàng bắt đầu từ việc trao đổi và lên kế hoạch.`,
   address: '12, ngõ 54 Kim Ngưu, Hà Nội',
   addressFull: '12, ngõ 54 Kim Ngưu, Hai Bà Trưng, Hà Nội',
   hotline: '0763.550.999',

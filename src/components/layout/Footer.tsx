@@ -22,7 +22,7 @@ export default function Footer() {
         {/* Column 1: Company Profile & Social */}
         <div>
           <h4>{site.name}</h4>
-          <p>{site.slogan}</p>
+          <p>Tư vấn, thiết kế, thi công xây mới, sửa chữa cải tạo nhà ở, văn phòng... trọn gói</p>
           <div className="footer__social">
             <a
               href={site.socials.facebook}

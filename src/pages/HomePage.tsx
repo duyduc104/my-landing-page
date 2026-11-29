@@ -10,7 +10,7 @@ export default function HomePage() {
   return (
     <div className="home-page">
       <h1 className="category-title">{site.name}</h1>
-      <p className="home-intro">{site.slogan}</p>
+      <p className="home-intro" style={{ whiteSpace: 'pre-wrap' }}>{site.slogan}</p>
 
       <div className="post-grid">
         {latestPosts.map((post) => (

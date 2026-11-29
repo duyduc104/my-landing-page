@@ -61,7 +61,7 @@ export default function Header() {
 
         <div className="brand__text">
           <strong>{site.name}</strong>
-          <span>{site.slogan}</span>
+          <span>Tư vấn, thiết kế, thi công xây mới, sửa chữa cải tạo nhà ở, văn phòng... trọn gói</span>
         </div>
 
         <ul className="brand__info">
