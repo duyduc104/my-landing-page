@@ -1,0 +1,312 @@
+/* Styles for Elementor and WordPress content pages (lien-he, ve-chung-toi, du-an, etc.) */
+
+/* Container and Grid Layout */
+.entry__content .elementor {
+  width: 100%;
+}
+
+.entry__content .elementor-section {
+  position: relative;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.entry__content .elementor-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  width: 100%;
+  align-items: flex-start;
+}
+
+.entry__content .elementor-column {
+  display: flex;
+  min-width: 0;
+}
+
+.entry__content .elementor-col-100,
+.entry__content .penci-ercol-100 {
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+}
+
+.entry__content .elementor-col-50,
+.entry__content .penci-ercol-50 {
+  flex: 0 0 calc(50% - 15px);
+  width: calc(50% - 15px);
+  max-width: calc(50% - 15px);
+}
+
+.entry__content .elementor-col-33,
+.entry__content .penci-ercol-33 {
+  flex: 0 0 calc(33.333% - 20px);
+  width: calc(33.333% - 20px);
+  max-width: calc(33.333% - 20px);
+}
+
+.entry__content .elementor-col-66,
+.entry__content .penci-ercol-66 {
+  flex: 0 0 calc(66.666% - 10px);
+  width: calc(66.666% - 10px);
+  max-width: calc(66.666% - 10px);
+}
+
+.entry__content .elementor-col-25,
+.entry__content .penci-ercol-25 {
+  flex: 0 0 calc(25% - 22.5px);
+  width: calc(25% - 22.5px);
+  max-width: calc(25% - 22.5px);
+}
+
+@media (max-width: 820px) {
+  .entry__content .elementor-col-50,
+  .entry__content .penci-ercol-50,
+  .entry__content .elementor-col-33,
+  .entry__content .penci-ercol-33,
+  .entry__content .elementor-col-66,
+  .entry__content .penci-ercol-66,
+  .entry__content .elementor-col-25,
+  .entry__content .penci-ercol-25 {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .entry__content .elementor-container {
+    gap: 20px;
+  }
+}
+
+.entry__content .elementor-widget-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.entry__content .elementor-widget {
+  width: 100%;
+}
+
+/* Hide duplicate breadcrumbs inside Elementor */
+.entry__content .elementor-widget-penci-single-breadcrumb,
+.entry__content .penci-breadcrumb,
+.entry__content .rank-math-breadcrumb {
+  display: none !important;
+}
+
+/* Banner / Top Heading Section */
+.entry__content .elementor-element-e00d120 {
+  background: #fdfaf3;
+  border-left: 4px solid var(--c-primary);
+  padding: 22px 26px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  margin-bottom: 25px;
+}
+
+.entry__content .elementor-heading-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--c-dark);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.entry__content .elementor-heading-title span {
+  font-weight: 600;
+  color: var(--c-text);
+}
+
+/* Left Column: Icon & Intro */
+.entry__content .elementor-widget-icon .elementor-icon-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.entry__content .elementor-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00b2ff 0%, #006aff 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 106, 255, 0.35);
+  transition: transform 0.25s ease;
+}
+
+.entry__content .elementor-icon:hover {
+  transform: scale(1.08);
+}
+
+.entry__content .elementor-icon i.fa-facebook-messenger,
+.entry__content .elementor-icon i {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background-color: #fff;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M256.55 8C116.52 8 8 110.34 8 248.57c0 72.3 29.71 134.78 78.07 177.94 8.35 7.51 6.63 11.86 8.05 58.23A19.92 19.92 0 0 0 116 504.66c39.08-18.72 54.3-26.69 61.2-29.88 24.3 6.75 51.5 10.42 79.35 10.42 140.03 0 248.55-102.34 248.55-240.57C505.1 110.34 396.58 8 256.55 8zm149.24 185.13l-73 115.57a37.31 37.31 0 0 1-53 10.75l-58.09-43.43a14.9 14.9 0 0 0-17.92 0l-77.92 59c-10.4 7.89-24.36-4.49-17.5-15.42l73-115.57a37.31 37.31 0 0 1 53-10.75l58.09 43.43a14.9 14.9 0 0 0 17.92 0l77.92-59c10.4-7.89 24.36 4.49 17.5 15.42z'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M256.55 8C116.52 8 8 110.34 8 248.57c0 72.3 29.71 134.78 78.07 177.94 8.35 7.51 6.63 11.86 8.05 58.23A19.92 19.92 0 0 0 116 504.66c39.08-18.72 54.3-26.69 61.2-29.88 24.3 6.75 51.5 10.42 79.35 10.42 140.03 0 248.55-102.34 248.55-240.57C505.1 110.34 396.58 8 256.55 8zm149.24 185.13l-73 115.57a37.31 37.31 0 0 1-53 10.75l-58.09-43.43a14.9 14.9 0 0 0-17.92 0l-77.92 59c-10.4 7.89-24.36-4.49-17.5-15.42l73-115.57a37.31 37.31 0 0 1 53-10.75l58.09 43.43a14.9 14.9 0 0 0 17.92 0l77.92-59c10.4-7.89 24.36 4.49 17.5 15.42z'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+.entry__content .penci-fancy-heading .penci-heading-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--c-dark);
+  margin-bottom: 14px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.entry__content .penci-fancy-heading .penci-heading-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 48px;
+  height: 3px;
+  background: var(--c-primary);
+  border-radius: 2px;
+}
+
+.entry__content .penci-heading-content.entry-content p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--c-text);
+  margin: 0 0 16px;
+}
+
+/* Right Column: Contact Form */
+.entry__content .pencif-contact-form-wrapper {
+  background: #fff;
+  border: 1px solid var(--c-border);
+  border-radius: 12px;
+  padding: 28px 24px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.05);
+}
+
+.entry__content .pencif-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.entry__content .pencif-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.entry__content .pencif-form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--c-dark);
+}
+
+.entry__content .pencif-form-controls {
+  width: 100%;
+}
+
+.entry__content .pencif-input,
+.entry__content .pencif-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  color: var(--c-text);
+  background: #fdfdfd;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.entry__content .pencif-input:focus,
+.entry__content .pencif-textarea:focus {
+  border-color: var(--c-primary);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 180, 0, 0.25);
+}
+
+.entry__content .pencif-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.entry__content .elementor-field-type-submit {
+  margin-top: 8px;
+}
+
+.entry__content .penci-button,
+.entry__content .pencif-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--c-primary);
+  color: #000;
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 13px 32px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s var(--ease);
+  width: auto;
+  min-width: 160px;
+  box-shadow: 0 4px 12px rgba(255, 180, 0, 0.3);
+}
+
+.entry__content .penci-button:hover,
+.entry__content .pencif-button:hover {
+  background: #111;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact form alert */
+.contact-form-alert {
+  padding: 14px 18px;
+  background: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  color: #2e7d32;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 18px;
+  line-height: 1.5;
+  animation: fadeUp 0.3s ease;
+}
+
+/* Map Section */
+.entry__content .elementor-widget-penci-map {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.entry__content .elementor-widget-penci-map iframe {
+  width: 100% !important;
+  height: 460px !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: block;
+}
+
+/* General Elementor Elements */
+.entry__content .elementor-text-editor {
+  line-height: 1.8;
+  color: var(--c-text);
+}
+
+.entry__content .elementor-image img {
+  border-radius: 8px;
+}
