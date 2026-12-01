@@ -4,8 +4,8 @@ import type { SiteConfig } from '@/types';
  * Thông tin doanh nghiệp — dễ dàng cập nhật thông tin khi bàn giao
  */
 export const site: SiteConfig = {
-  name: 'Công ty TNHH Xây Dựng và Cải Tạo HOMEHANOI',
-  shortName: 'HomeHN',
+  name: 'Công ty TNHH Xây Dựng và Cải Tạo Nam Khôi',
+  shortName: 'Nam Khôi',
   slogan: `Tư vấn, thiết kế, thi công xây mới, sửa chữa cải tạo nhà ở, văn phòng... trọn gói\n
     Nguyên tắc Khách hàng cảm nhận qua nội dung
     - Bán giải pháp, không bán sản phẩm Nam Khôi Home tìm hiểu vấn đề của ngôi nhà trước khi đề xuất dịch vụ.
@@ -27,9 +27,8 @@ export const site: SiteConfig = {
     youtube: 'https://www.youtube.com/@XâyDựngCảiTạoHomeHN',
     tiktok: 'https://www.tiktok.com/@xaydungcaitaohomehn',
   },
-  logo: '/images/Logo-web.png', // Tải về qua lệnh sync
-  logoRemote:
-    'https://xaydungcaitaohomehn.com/wp-content/uploads/2024/10/Logo-web.png',
+  logo: '/images/logo-nam-khoi.jpg',
+  logoRemote: '/images/logo-nam-khoi.jpg',
 };
 
 /**

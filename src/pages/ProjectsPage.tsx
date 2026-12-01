@@ -99,10 +99,10 @@ export default function ProjectsPage() {
       {/* Hero Header */}
       <section style={{ background: '#fdfaf3', borderLeft: '4px solid var(--c-primary)', padding: '26px 24px', borderRadius: '8px', marginBottom: '28px' }}>
         <h1 style={{ fontSize: '28px', fontWeight: 700, marginBottom: '8px', color: '#111' }}>
-          Dự Án Xây Dựng & Cải Tạo Tiêu Biểu
+          Dự Án Xây Mới Trọn Gói & Cải Tạo Thực Tế
         </h1>
         <p style={{ fontSize: '15px', color: '#555', margin: 0, lineHeight: 1.7 }}>
-          Khám phá những công trình nhà ở, chung cư, nhà tập thể và showroom đã được HOMEHANOI thi công thành công với chất lượng vượt trội và chi phí tối ưu.
+          Tham khảo các công trình xây mới nhà phố trọn gói, cải tạo nhà ở, chung cư và không gian kinh doanh do Nam Khôi trực tiếp khảo sát, thiết kế và thi công.
         </p>
       </section>
 
@@ -206,7 +206,7 @@ export default function ProjectsPage() {
           Bạn muốn hiện thực hóa không gian sống mơ ước của mình?
         </h3>
         <p style={{ color: '#666', marginBottom: '20px' }}>
-          Đội ngũ kiến trúc sư và kỹ sư của HOMEHANOI luôn sẵn sàng đồng hành từ khâu lên ý tưởng đến hoàn thiện chìa khóa trao tay.
+          Đội ngũ kiến trúc sư và kỹ sư của Nam Khôi luôn sẵn sàng đồng hành từ khâu lên ý tưởng đến hoàn thiện chìa khóa trao tay.
         </p>
         <a className="btn" href={tel(site.hotline)}>
           Liên Hệ Khảo Sát: {site.hotline}

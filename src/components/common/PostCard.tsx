@@ -16,7 +16,7 @@ export default function PostCard({ post }: PostCardProps) {
         {post.image ? (
           <img src={post.image} alt={post.title} loading="lazy" />
         ) : (
-          <span className="post-card__ph">HOME HANOI</span>
+          <span className="post-card__ph">NAM KHÔI</span>
         )}
       </Link>
 

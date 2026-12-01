@@ -14,7 +14,7 @@ import { site, tel } from '@/config/site';
 export default function ConsultingPage() {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [demand, setDemand] = useState('cai-tao');
+  const [demand, setDemand] = useState('xay-moi');
   const [note, setNote] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
@@ -54,7 +54,7 @@ export default function ConsultingPage() {
     {
       icon: <FaHandshake />,
       title: 'Lựa Chọn Vật Liệu Phù Hợp Ngân Sách',
-      desc: 'Tư vấn so sánh các dòng vật liệu (sơn, gạch, nhôm kính, sàn gỗ, thạch cao...) giúp chủ nhà chọn giải pháp bền đẹp và tiết kiệm nhất.',
+      desc: 'Tư vấn so sánh các dòng vật liệu (thép, xi măng, sơn, gạch, nhôm kính, sàn gỗ...) giúp chủ nhà cân đối độ bền và mức đầu tư hợp lý.',
     },
     {
       icon: <FaPhoneVolume />,
@@ -66,7 +66,7 @@ export default function ConsultingPage() {
   const faqList = [
     {
       q: 'Chi phí khảo sát và lên báo giá có mất tiền không?',
-      a: 'Hoàn toàn MIỄN PHÍ. Kỹ sư của HOMEHANOI sẽ đến khảo sát thực tế, đo đạc và gửi bảng dự toán chi tiết cho bạn mà không thu bất kỳ khoản phí nào.',
+      a: 'Hoàn toàn MIỄN PHÍ. Kỹ sư của Nam Khôi sẽ đến khảo sát thực tế, đo đạc và gửi bảng dự toán chi tiết cho bạn mà không thu bất kỳ khoản phí nào.',
     },
     {
       q: 'Thời gian thi công cải tạo nhà thường mất bao lâu?',
@@ -74,7 +74,7 @@ export default function ConsultingPage() {
     },
     {
       q: 'Trong quá trình thi công có phát sinh chi phí ngoài hợp đồng không?',
-      a: 'HOMEHANOI cam kết KHÔNG PHÁT SINH chi phí nếu không có sự thay đổi thiết kế hoặc yêu cầu bổ sung hạng mục từ phía chủ nhà.',
+      a: 'Nam Khôi cam kết KHÔNG PHÁT SINH chi phí nếu không có sự thay đổi thiết kế hoặc yêu cầu bổ sung hạng mục từ phía chủ nhà.',
     },
     {
       q: 'Chế độ bảo hành sau khi hoàn thiện công trình như thế nào?',
@@ -89,10 +89,10 @@ export default function ConsultingPage() {
       {/* Hero Header */}
       <section style={{ background: '#fdfaf3', borderLeft: '4px solid var(--c-primary)', padding: '26px 24px', borderRadius: '8px', marginBottom: '32px' }}>
         <h1 style={{ fontSize: '28px', fontWeight: 700, marginBottom: '8px', color: '#111' }}>
-          Tư Vấn Chuyên Nghiệp Về Dịch Vụ Sửa Nhà & Xây Dựng Trọn Gói
+          Tư Vấn Chuyên Nghiệp Về Xây Mới Trọn Gói & Cải Tạo Nhà
         </h1>
         <p style={{ fontSize: '15px', color: '#555', margin: 0, lineHeight: 1.7 }}>
-          Đội ngũ kiến trúc sư và kỹ sư của HOMEHANOI luôn sẵn sàng đồng hành, tư vấn giải pháp tối ưu công năng, thẩm mỹ và chi phí cho ngôi nhà của bạn.
+          Đội ngũ kiến trúc sư và kỹ sư của Nam Khôi đồng hành cùng gia chủ từ bước lập kế hoạch xây mới trọn gói, dự toán vật tư đến tối ưu công năng và tiến độ thi công.
         </p>
       </section>
 
@@ -109,7 +109,7 @@ export default function ConsultingPage() {
 
           {submitted && (
             <div style={{ padding: '12px 16px', background: '#e8f5e9', border: '1px solid #c8e6c9', color: '#2e7d32', borderRadius: '6px', marginBottom: '16px', fontSize: '14px' }}>
-              ✓ Đã gửi yêu cầu thành công! HOMEHANOI sẽ liên hệ với bạn trong thời gian sớm nhất.
+              ✓ Đã gửi yêu cầu thành công! Nam Khôi sẽ liên hệ với bạn trong thời gian sớm nhất.
             </div>
           )}
 
@@ -151,8 +151,8 @@ export default function ConsultingPage() {
                 onChange={(e) => setDemand(e.target.value)}
                 style={{ width: '100%', padding: '11px 13px', border: '1px solid #ccc', borderRadius: '6px', fontSize: '14px', outline: 'none', boxSizing: 'border-box', background: '#fff' }}
               >
+                <option value="xay-moi">Xây nhà mới trọn gói (Chìa khóa trao tay)</option>
                 <option value="cai-tao">Cải tạo / Sửa chữa nhà ở, chung cư</option>
-                <option value="xay-moi">Xây nhà mới trọn gói</option>
                 <option value="noi-that">Thiết kế & thi công nội thất</option>
                 <option value="chong-tham">Xử lý chống thấm dứt điểm</option>
                 <option value="dien-nuoc">Sửa chữa điện nước</option>
@@ -210,7 +210,7 @@ export default function ConsultingPage() {
               <li>Khảo sát hiện trường tận nơi không thu phí.</li>
               <li>Tư vấn phương án tiết kiệm 15 – 25% chi phí cho gia chủ.</li>
               <li>Bảng báo giá minh bạch, bóc tách cụ thể từng mét vuông.</li>
-              <li>Tuyệt đối bảo mật thông tin khách hàng.</li>
+              <li>Bảo mật thông tin và hồ sơ công trình của khách hàng.</li>
             </ul>
           </div>
         </div>

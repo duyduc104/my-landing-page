@@ -28,7 +28,7 @@ export default function RecruitmentPage() {
       quantity: '01 người',
       salary: '10 – 16 triệu + Thưởng dự án',
       experience: 'Ưu tiên ứng viên có kinh nghiệm, nhận đào tạo ứng viên mới ra trường năng động',
-      location: 'Văn phòng HOMEHANOI tại Hà Nội',
+      location: 'Văn phòng Nam Khôi tại Hà Nội',
       description: [
         'Khảo sát hiện trạng cùng kỹ sư để nắm bắt nhu cầu và ý tưởng của khách hàng.',
         'Lên phương án mặt bằng công năng 2D (AutoCAD) và phối cảnh 3D (SketchUp / 3ds Max).',
@@ -76,17 +76,17 @@ export default function RecruitmentPage() {
       {/* Hero Header */}
       <section style={{ background: '#fdfaf3', borderLeft: '4px solid var(--c-primary)', padding: '26px 24px', borderRadius: '8px', marginBottom: '28px' }}>
         <h1 style={{ fontSize: '28px', fontWeight: 700, marginBottom: '8px', color: '#111' }}>
-          Tuyển Dụng Nhân Sự – Gia Nhập Đội Ngũ HOMEHANOI
+          Tuyển Dụng Nhân Sự – Gia Nhập Đội Ngũ Nam Khôi
         </h1>
         <p style={{ fontSize: '15px', color: '#555', margin: 0, lineHeight: 1.7 }}>
-          Công ty TNHH Xây Dựng và Cải Tạo HOMEHANOI liên tục tìm kiếm những đồng đội đam mê, trách nhiệm để cùng kiến tạo những công trình chất lượng tại Thủ đô!
+          Công ty TNHH Xây Dựng và Cải Tạo Nam Khôi liên tục tìm kiếm những đồng đội đam mê, trách nhiệm để cùng kiến tạo những công trình chất lượng tại Thủ đô!
         </p>
       </section>
 
       {/* Benefits Section */}
       <section style={{ background: '#fff', border: '1px solid var(--c-border)', borderRadius: '10px', padding: '24px', marginBottom: '32px' }}>
         <h2 style={{ fontSize: '20px', fontWeight: 700, marginBottom: '16px', color: '#111' }}>
-          Quyền Lợi Chung Cho Nhân Sự HOMEHANOI
+          Quyền Lợi Chung Cho Nhân Sự Nam Khôi
         </h2>
         <ul style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '12px' }}>
           {benefits.map((b, i) => (

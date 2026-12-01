@@ -40,7 +40,7 @@ export default function EntryPage() {
         const alertBox = document.createElement('div');
         alertBox.className = 'contact-form-alert';
         alertBox.innerHTML =
-          '<strong>✓ Gửi thành công!</strong> Cảm ơn bạn đã liên hệ. HOMEHANOI sẽ liên hệ lại với bạn trong thời gian sớm nhất.';
+          '<strong>✓ Gửi thành công!</strong> Cảm ơn bạn đã liên hệ. Nam Khôi sẽ liên hệ lại với bạn trong thời gian sớm nhất.';
 
         wrapper?.insertBefore(alertBox, wrapper.firstChild);
         (form as HTMLFormElement).reset();

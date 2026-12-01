@@ -16,18 +16,18 @@ import { site, tel } from '@/config/site';
 export default function ServicesPage() {
   const serviceList = [
     {
-      icon: <FaHammer />,
-      title: 'Cải Tạo & Sửa Chữa Nhà Trọn Gói',
-      desc: 'Cải tạo chung cư cũ, nhà tập thể, nhà phố, cửa hàng, showroom kinh doanh, nhà hàng ăn/cafe với chi phí tiết kiệm, bảo hành 5-10 năm.',
-      link: '/category/cai-tao',
-      highlights: ['Cải tạo chung cư cũ', 'Cải tạo nhà tập thể', 'Sửa chữa nhà phố', 'Cải tạo showroom, quán cafe'],
+      icon: <FaHouseChimney />,
+      title: 'Xây Mới Trọn Gói (Chìa Khóa Trao Tay)',
+      desc: 'Dịch vụ trọng tâm của Nam Khôi: đồng hành từ khảo sát địa chất, thiết kế kiến trúc – kết cấu, xin phép xây dựng đến thi công phần thô và hoàn thiện bàn giao.',
+      link: '/category/xay-moi',
+      highlights: ['Thiết kế kiến trúc & kết cấu chuẩn', 'Dự toán vật tư bóc tách rõ ràng', 'Kiểm soát chi phí, hạn chế phát sinh', 'Bảo hành kết cấu & hoàn thiện theo hợp đồng'],
     },
     {
-      icon: <FaHouseChimney />,
-      title: 'Xây Nhà Trọn Gói (Chìa Khóa Trao Tay)',
-      desc: 'Giải pháp tất tay trong một, từ khảo sát thiết kế kiến trúc, xin phép xây dựng đến thi công hoàn thiện trọn gói, an tâm tuyệt đối.',
-      link: '/category/xay-moi',
-      highlights: ['Thiết kế kiến trúc chuẩn', 'Báo giá vật tư rõ ràng', 'Không phát sinh chi phí', 'Bảo hành kết cấu lâu dài'],
+      icon: <FaHammer />,
+      title: 'Cải Tạo & Sửa Chữa Nhà Trọn Gói',
+      desc: 'Cải tạo chung cư cũ, nhà tập thể, nhà phố, cửa hàng, showroom kinh doanh, nhà hàng/cafe với phương án kết cấu an toàn và bảo hành rõ ràng.',
+      link: '/category/cai-tao',
+      highlights: ['Cải tạo nhà phố, chung cư cũ', 'Cải tạo nhà tập thể', 'Nâng tầng, xử lý kết cấu', 'Cải tạo showroom, văn phòng'],
     },
     {
       icon: <FaCouch />,
@@ -67,16 +67,16 @@ export default function ServicesPage() {
     {
       icon: <FaRectangleAd />,
       title: 'Lắp Đặt Biển Bảng Quảng Cáo',
-      desc: 'Thi công biển hiệu alu, chữ nổi led, hộp đèn, biển bạt cho cửa hàng, công ty với chi phí tiết kiệm nhất thị trường.',
+      desc: 'Thi công biển hiệu alu, chữ nổi led, hộp đèn, biển bạt cho cửa hàng, công ty với báo giá minh bạch theo kích thước và vật liệu.',
       link: '/dich-vu-lap-dat-bien-bang-gia-re-chi-tu-499k',
-      highlights: ['Thi công nhanh trong ngày', 'Giá chỉ từ 499k', 'Bền đẹp dưới thời tiết', 'Bảo hành led và nguồn'],
+      highlights: ['Thi công đúng tiến độ', 'Vật liệu rõ nguồn gốc', 'Bền đẹp ngoài trời', 'Bảo hành led và nguồn'],
     },
     {
       icon: <FaTruckPickup />,
       title: 'Đập Phá & Vận Chuyển Trạc Thải',
-      desc: 'Đội thợ đập phá chuyên nghiệp, máy móc hiện đại, thu dọn phế thải xây dựng nhanh gọn, đảm bảo an toàn kết cấu nhà xung quanh.',
+      desc: 'Đội thợ đập phá chuyên nghiệp, máy móc phù hợp mặt bằng, thu dọn phế thải xây dựng gọn gàng và tuân thủ an toàn cho nhà liền kề.',
       link: '/bao-gia-dap-pha-chuyen-trac-homehn',
-      highlights: ['Báo giá nhanh chóng', 'Xe chở trạc chuyên dụng', 'An toàn tuyệt đối', 'Không ảnh hưởng nhà bên cạnh'],
+      highlights: ['Khảo sát & báo giá rõ ràng', 'Xe chở trạc chuyên dụng', 'Biện pháp che chắn an toàn', 'Hạn chế ảnh hưởng nhà liền kề'],
     },
   ];
 
@@ -87,10 +87,10 @@ export default function ServicesPage() {
       {/* Hero Banner */}
       <section style={{ background: '#fdfaf3', borderLeft: '4px solid var(--c-primary)', padding: '26px 24px', borderRadius: '8px', marginBottom: '32px' }}>
         <h1 style={{ fontSize: '28px', fontWeight: 700, marginBottom: '8px', color: '#111' }}>
-          Dịch Vụ Xây Dựng & Cải Tạo Tại HOMEHANOI
+          Dịch Vụ Xây Mới Trọn Gói & Cải Tạo Tại Nam Khôi
         </h1>
         <p style={{ fontSize: '15px', color: '#555', margin: 0, lineHeight: 1.7 }}>
-          Khám phá hệ sinh thái dịch vụ xây dựng, sửa chữa cải tạo nhà ở và văn phòng toàn diện của chúng tôi để kiến tạo không gian sống hoàn hảo nhất cho bạn!
+          Giải pháp xây mới trọn gói chìa khóa trao tay cùng hệ thống hạng mục thiết kế, hoàn thiện và cải tạo nhà ở bài bản, minh bạch dự toán cho gia chủ.
         </p>
       </section>
 
@@ -132,7 +132,7 @@ export default function ServicesPage() {
           Bạn Đang Cần Khảo Sát & Báo Giá Nhanh?
         </h3>
         <p style={{ color: '#666', marginBottom: '22px', maxWidth: '600px', margin: '0 auto 22px' }}>
-          Đội ngũ kỹ sư của HOMEHANOI luôn sẵn sàng có mặt tại hiện trường để tư vấn phương án thi công tối ưu và gửi báo giá trong ngày.
+          Đội ngũ kỹ sư của Nam Khôi luôn sẵn sàng có mặt tại hiện trường để tư vấn phương án thi công tối ưu và gửi báo giá trong ngày.
         </p>
         <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
           <a className="btn" href={tel(site.hotline)}>

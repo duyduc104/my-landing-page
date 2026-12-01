@@ -69,7 +69,7 @@ export default function ContactPage() {
     } - ${formData.name.trim()}`;
 
     const emailBody = [
-      `Kính gửi Công ty TNHH Xây Dựng và Cải Tạo HOMEHANOI,`,
+      `Kính gửi Công ty TNHH Xây Dựng và Cải Tạo Nam Khôi,`,
       ``,
       `Tôi gửi thông tin liên hệ và yêu cầu tư vấn với nội dung như sau:`,
       `--------------------------------------------------`,
@@ -126,9 +126,9 @@ export default function ContactPage() {
 
       {/* Hero Banner */}
       <div className="contact-hero">
-        <h1 className="contact-hero__title">Liên hệ với HOMEHANOI</h1>
+        <h1 className="contact-hero__title">Liên hệ với Công ty Nam Khôi</h1>
         <p className="contact-hero__lead">
-          Tư vấn, thiết kế và thi công xây mới, sửa chữa cải tạo trọn gói. Hotline 24/7:{' '}
+          Tư vấn, thiết kế và thi công xây mới trọn gói chìa khóa trao tay, cải tạo nhà ở bài bản. Hotline hỗ trợ:{' '}
           <a className="contact-hero__hotline" href={tel(site.hotline)}>
             {site.hotline}
           </a>{' '}
@@ -352,7 +352,7 @@ export default function ContactPage() {
                 name="subject"
                 type="text"
                 className="form-input"
-                placeholder="Ví dụ: Cải tạo nhà tập thể, Thiết kế nội thất chung cư..."
+                placeholder="Ví dụ: Xây nhà mới trọn gói 4 tầng, Thiết kế thi công nhà phố..."
                 value={formData.subject}
                 onChange={handleChange}
               />
@@ -396,7 +396,7 @@ export default function ContactPage() {
       <div className="contact-map-card">
         <h3>Bản đồ vị trí văn phòng</h3>
         <iframe
-          title="Bản đồ vị trí văn phòng HOMEHANOI"
+          title="Bản đồ vị trí văn phòng Công ty Nam Khôi"
           src="https://maps.google.com/maps?q=332a%20P.%20V%C4%A9nh%20H%C6%B0ng%2C%20V%C4%A9nh%20H%C6%B0ng%2C%20Hai%20B%C3%A0%20Tr%C6%B0ng%2C%20H%C3%A0%20N%E1%BB%99i%2C%20Vi%E1%BB%87t%20Nam&t=m&z=16&output=embed&iwloc=near&maptype=road"
           loading="lazy"
         />

@@ -59,13 +59,13 @@ export default function AboutPage() {
       {/* Hero Banner */}
       <section className="about-hero" style={{ background: '#fdfaf3', borderLeft: '4px solid var(--c-primary)', padding: '28px 24px', borderRadius: '8px', marginBottom: '32px' }}>
         <h1 style={{ fontSize: '28px', fontWeight: 700, marginBottom: '10px', color: '#111' }}>
-          CÔNG TY TNHH XÂY DỰNG VÀ CẢI TẠO HOMEHANOI
+          CÔNG TY TNHH XÂY DỰNG VÀ CẢI TẠO NAM KHÔI
         </h1>
         <p style={{ fontSize: '18px', color: '#d32f2f', fontWeight: 600, margin: '0 0 10px' }}>
-          Kiến Tạo Không Gian – Vững Bền Tương Lai
+          Kiến Tạo Tổ Ấm – Vững Bền Tương Lai
         </p>
         <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.7, margin: 0 }}>
-          Trong hơn một thập kỷ qua, Xây dựng cải tạo HomeHN đã khẳng định vị thế là đơn vị tiên phong và đáng tin cậy trong lĩnh vực xây mới, sửa chữa và cải tạo trọn gói tại Hà Nội.
+          Trong hơn một thập kỷ qua, Công ty Xây dựng và Cải tạo Nam Khôi tập trung chuyên sâu vào lĩnh vực <strong>xây mới trọn gói chìa khóa trao tay</strong> cùng giải pháp thiết kế – cải tạo nhà ở tại Hà Nội, đồng hành cùng gia chủ từ khâu khảo sát, dự toán đến bàn giao hoàn thiện.
         </p>
       </section>
 
@@ -75,10 +75,10 @@ export default function AboutPage() {
           Sứ Mệnh Của Chúng Tôi
         </h2>
         <p style={{ fontSize: '15px', lineHeight: 1.8, color: '#333', marginBottom: '14px' }}>
-          HOMEHANOI ra đời với sứ mệnh biến những ý tưởng, mong muốn của khách hàng thành hiện thực. Chúng tôi không đơn thuần là người thợ xây dựng, mà là những người kiến tạo không gian sống và làm việc hoàn hảo, nơi mỗi đường nét, chi tiết đều được chăm chút tỉ mỉ, mang đậm dấu ấn cá nhân và đáp ứng tối đa nhu cầu sử dụng thực tế.
+          Nam Khôi ra đời với mong muốn giúp gia chủ xây dựng tổ ấm mới trọn gói một cách rõ ràng, chủ động ngân sách và hạn chế rủi ro kỹ thuật. Chúng tôi lắng nghe nhu cầu sinh hoạt thực tế của từng gia đình để đưa ra giải pháp thiết kế và thi công phù hợp công năng, bền vững theo thời gian.
         </p>
         <p style={{ fontSize: '15px', lineHeight: 1.8, color: '#333' }}>
-          Với triết lý <strong>“Xây dựng từ tâm – Nâng tầm đẳng cấp”</strong>, đội ngũ kỹ thuật của chúng tôi cam kết mang đến dịch vụ chất lượng cao với mức chi phí tối ưu nhất, giúp chủ nhà an tâm tuyệt đối trong suốt quá trình xây dựng.
+          Với phương châm <strong>“Xây dựng bằng cái tâm – Chứng minh bằng công trình thực tế”</strong>, đội ngũ kỹ sư Nam Khôi minh bạch từ hồ sơ thiết kế, chủng loại vật tư đến tiến độ thi công, giúp chủ nhà an tâm trong suốt hành trình dựng xây ngôi nhà mới.
         </p>
       </section>
 
@@ -121,10 +121,10 @@ export default function AboutPage() {
       {/* Call to action */}
       <section className="about-cta center" style={{ padding: '20px 0' }}>
         <h3 style={{ fontSize: '20px', fontWeight: 700, marginBottom: '12px' }}>
-          Bạn cần tư vấn giải pháp xây mới hoặc cải tạo nhà?
+          Bạn đang lên kế hoạch xây mới trọn gói hoặc cải tạo tổ ấm?
         </h3>
         <p style={{ color: '#666', marginBottom: '20px' }}>
-          Liên hệ ngay với kỹ sư trưởng của HOMEHANOI để được khảo sát và tư vấn phương án tối ưu nhất.
+          Liên hệ với kỹ sư trưởng của Nam Khôi để trao đổi nhu cầu, khảo sát thực tế và lập phương án dự toán phù hợp ngân sách gia đình.
         </p>
         <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
           <a className="btn" href={tel(site.hotline)}>

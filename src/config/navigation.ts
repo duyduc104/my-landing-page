@@ -18,6 +18,20 @@ export const mainNav: NavItem[] = [
   },
   createNavItem('Về chúng tôi', 've-chung-toi'),
   {
+    label: 'Xây mới trọn gói',
+    to: '/category/xay-moi',
+    children: [
+      createNavItem(
+        'Xây nhà mới trọn gói',
+        'xay-nha-tron-goi-2025-giai-phap-tat-tay-trong-mot-an-tam-song-thanh-thoi'
+      ),
+      createNavItem(
+        'Thiết kế & xây dựng nhà trọn gói',
+        'thiet-ke-xay-dung-nha-tron-goi-tai-ha-noi-tu-van-tan-noi-gia-ca-canh-tranh'
+      ),
+    ],
+  },
+  {
     label: 'Thiết kế & Nội thất',
     to: '/category/thiet-ke-noi-that',
     children: [
@@ -66,16 +80,6 @@ export const mainNav: NavItem[] = [
       createNavItem(
         'Cải tạo nhà tập thể cũ',
         'sua-chua-cai-tao-nha-tap-the-cu-tai-ha-noi-thi-cong-tron-goi-uy-tin'
-      ),
-    ],
-  },
-  {
-    label: 'Xây mới',
-    to: '/category/xay-moi',
-    children: [
-      createNavItem(
-        'Xây nhà trọn gói',
-        'xay-nha-tron-goi-2025-giai-phap-tat-tay-trong-mot-an-tam-song-thanh-thoi'
       ),
     ],
   },
@@ -129,8 +133,8 @@ export const mainNav: NavItem[] = [
  * Tiêu đề hiển thị cho các danh mục bài viết
  */
 export const categoryTitles: Record<string, string> = {
+  'xay-moi': 'Xây Mới Trọn Gói',
   'cai-tao': 'Cải Tạo Nhà Cửa',
-  'xay-moi': 'Xây Nhà Mới',
   'thiet-ke-noi-that': 'Thiết Kế & Nội Thất',
   'dich-vu-khac': 'Dịch Vụ Khác',
   'tin-tuc': 'Tin Tức & Kinh Nghiệm',

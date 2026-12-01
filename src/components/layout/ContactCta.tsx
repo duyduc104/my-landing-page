@@ -7,20 +7,20 @@ interface FeatureItem {
 
 const FEATURES: FeatureItem[] = [
   {
-    title: 'Phục Vụ 24/7',
-    description: `Liên hệ với chúng tôi bất kỳ lúc nào qua hotline: ${site.hotline}`,
+    title: 'Xây Mới Trọn Gói',
+    description: 'Đồng hành từ khảo sát, thiết kế, xin phép xây dựng đến bàn giao hoàn thiện',
   },
   {
-    title: 'Đội Ngũ Chuyên Nghiệp',
-    description: 'Bạn chỉ cần đưa ra ý tưởng, chúng tôi sẽ thực hiện phần còn lại',
+    title: 'Dự Toán Minh Bạch',
+    description: 'Bóc tách khối lượng rõ ràng theo từng hạng mục, cân đối đúng ngân sách gia chủ',
   },
   {
-    title: 'Giá Thành Hợp Lý',
-    description: 'Dịch vụ tốt nhất với mức chi phí tối ưu và cạnh tranh nhất',
+    title: 'Đội Ngũ Thực Chiến',
+    description: 'Kỹ sư giám sát trực tiếp công trình, thi công đúng bản vẽ và đúng tiến độ',
   },
   {
-    title: 'Bảo Hành Dài Hạn',
-    description: 'Chế độ bảo hành và bảo trì chu đáo cho sự an tâm tuyệt đối',
+    title: 'Bảo Hành Rõ Ràng',
+    description: 'Hợp đồng quy định cụ thể thời hạn bảo hành kết cấu và bảo trì sau bàn giao',
   },
 ];
 
