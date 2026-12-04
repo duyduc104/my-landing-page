@@ -502,7 +502,7 @@ export const entries: Entry[] = [
       <ul>
       <li>
       <p class="ds-markdown-paragraph">
-      Gọi điện/Zalo <b>0763.550.999</b>
+      Gọi điện/Zalo <b>+84 97 5738863 Mr. Hoà</b>
       </p>
       </li>
       <li>
@@ -643,7 +643,7 @@ export const entries: Entry[] = [
     <strong>[👉 NHẤC MÁY GỌI NGAY HOẶC NHẮN TIN ZALO ĐỂ KHÔNG BỎ LỠ!]</strong>
     </p>
     <p class="ds-markdown-paragraph">
-    <strong>HOTLINE/ZALO: 0763.550.999</strong>
+    <strong>HOTLINE/ZALO: +84 97 5738863 Mr. Hoà</strong>
     <br />
     <strong>(Kết nối miễn phí &#8211; Phục vụ 24/7)</strong><strong>: Nam Khôi &#8211; Mang không gian đẹp đến tận nhà bạn, chỉ sau một cuộc gọi!&#8221;</strong>
     </p>
